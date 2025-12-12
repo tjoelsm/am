@@ -59,3 +59,15 @@ Ejemplo: http://127.0.0.1:8000/report/ES0000000000
 - El mapeo OpenFIGI necesita clave para funcionar correctamente.
 - La heurística de sentimiento es básica; para producción usa modelos HuggingFace o servicios especializados.
 - Añade tests y backtesting de la heurística antes de usar en producción.
+
+## ejecutar aplicacion
+ - python -m venv venv ()
+ - Activa el entorno: venv\Scripts\Activate.ps1
+   > Si te sale error de “execution policy”:
+      Ejecuta esto: Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+      Después vuelve a activar: venv\Scripts\Activate.ps1
+ - Verás que el prompt cambia a: "(venv) PS C:\path\to\project>"
+ - Con el entorno virtual activado, installar credenciales: pip install -r requirements.txt
+ - Ejecutar el servidor local: uvicorn app.main:app --reload
+   > Si no funciona, puede ser porque Uvicorn no esté en PATH. Puedes ejecutarlo así: python -m uvicorn app.main:app --reload
+ - http://127.0.0.1:8000/report/ES0000000000
