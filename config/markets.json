@@ -1,17 +1,270 @@
 {
     "XLIS": {
         "name": "Euronext Lisbon",
-        "provider": "leeway",
-        "code": "LS"
+        "provider": "lsexchange",
+        "code": "LS",
+        "country": "Portugal",
+        "country_code": "PT",
+        "timezone": "WET",
+        "currency": "EUR",
+        "trading_hours": "08:00 - 16:30",
+        "segment": "Equities",
+        "api": {
+            "base_url": "https://www.euronext.com/en/api",
+            "timeout": 10,
+            "fallback": "yfinance"
+        }
     },
-    "XMC": {
+    "XMAD": {
         "name": "Bolsa de Madrid",
         "provider": "marketstack",
-        "code": "MC"
+        "code": "MC",
+        "country": "Spain",
+        "country_code": "ES",
+        "timezone": "CET",
+        "currency": "EUR",
+        "trading_hours": "09:00 - 17:35",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
+    },
+    "XETR": {
+        "name": "Deutsche Börse (Xetra)",
+        "provider": "marketstack",
+        "code": "XETR",
+        "country": "Germany",
+        "country_code": "DE",
+        "timezone": "CET",
+        "currency": "EUR",
+        "trading_hours": "08:00 - 22:00",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
+    },
+    "XPAR": {
+        "name": "Euronext Paris",
+        "provider": "marketstack",
+        "code": "XPAR",
+        "country": "France",
+        "country_code": "FR",
+        "timezone": "CET",
+        "currency": "EUR",
+        "trading_hours": "09:00 - 17:35",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
+    },
+    "XAMS": {
+        "name": "Euronext Amsterdam",
+        "provider": "marketstack",
+        "code": "XAMS",
+        "country": "Netherlands",
+        "country_code": "NL",
+        "timezone": "CET",
+        "currency": "EUR",
+        "trading_hours": "09:00 - 17:35",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
+    },
+    "XBRU": {
+        "name": "Euronext Brussels",
+        "provider": "marketstack",
+        "code": "XBRU",
+        "country": "Belgium",
+        "country_code": "BE",
+        "timezone": "CET",
+        "currency": "EUR",
+        "trading_hours": "09:00 - 17:35",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
+    },
+    "XMIL": {
+        "name": "Borsa Italiana (Milan)",
+        "provider": "marketstack",
+        "code": "XMIL",
+        "country": "Italy",
+        "country_code": "IT",
+        "timezone": "CET",
+        "currency": "EUR",
+        "trading_hours": "09:00 - 17:30",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
+    },
+    "XSWX": {
+        "name": "SIX Swiss Exchange",
+        "provider": "marketstack",
+        "code": "XSWX",
+        "country": "Switzerland",
+        "country_code": "CH",
+        "timezone": "CET",
+        "currency": "CHF",
+        "trading_hours": "09:00 - 17:30",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
+    },
+    "XWBO": {
+        "name": "Vienna Stock Exchange",
+        "provider": "marketstack",
+        "code": "XWBO",
+        "country": "Austria",
+        "country_code": "AT",
+        "timezone": "CET",
+        "currency": "EUR",
+        "trading_hours": "08:55 - 17:35",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
+    },
+    "XSTO": {
+        "name": "Nasdaq Stockholm",
+        "provider": "marketstack",
+        "code": "XSTO",
+        "country": "Sweden",
+        "country_code": "SE",
+        "timezone": "CET",
+        "currency": "SEK",
+        "trading_hours": "09:00 - 17:30",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
+    },
+    "XCSE": {
+        "name": "Nasdaq Copenhagen",
+        "provider": "marketstack",
+        "code": "XCSE",
+        "country": "Denmark",
+        "country_code": "DK",
+        "timezone": "CET",
+        "currency": "DKK",
+        "trading_hours": "09:00 - 17:00",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
+    },
+    "XHEL": {
+        "name": "Nasdaq Helsinki",
+        "provider": "marketstack",
+        "code": "XHEL",
+        "country": "Finland",
+        "country_code": "FI",
+        "timezone": "EET",
+        "currency": "EUR",
+        "trading_hours": "10:00 - 18:25",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
+    },
+    "XOSL": {
+        "name": "Oslo Bors",
+        "provider": "marketstack",
+        "code": "XOSL",
+        "country": "Norway",
+        "country_code": "NO",
+        "timezone": "CET",
+        "currency": "NOK",
+        "trading_hours": "09:00 - 16:25",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
+    },
+    "XTAE": {
+        "name": "Tel Aviv Stock Exchange",
+        "provider": "marketstack",
+        "code": "XTAE",
+        "country": "Israel",
+        "country_code": "IL",
+        "timezone": "EET",
+        "currency": "ILS",
+        "trading_hours": "09:30 - 16:30",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
+    },
+    "XIST": {
+        "name": "Borsa Istanbul",
+        "provider": "marketstack",
+        "code": "XIST",
+        "country": "Turkey",
+        "country_code": "TR",
+        "timezone": "EET",
+        "currency": "TRY",
+        "trading_hours": "10:00 - 17:30",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
+    },
+    "XLON": {
+        "name": "London Stock Exchange",
+        "provider": "marketstack",
+        "code": "XLON",
+        "country": "United Kingdom",
+        "country_code": "GB",
+        "timezone": "GMT",
+        "currency": "GBP",
+        "trading_hours": "08:00 - 16:30",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
     },
     "XNYS": {
-        "name": "NYSE",
+        "name": "New York Stock Exchange",
         "provider": "marketstack",
-        "code": "XNYS"
+        "code": "XNYS",
+        "country": "United States",
+        "country_code": "US",
+        "timezone": "EST",
+        "currency": "USD",
+        "trading_hours": "09:30 - 16:00",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
+    },
+    "XNAS": {
+        "name": "NASDAQ",
+        "provider": "marketstack",
+        "code": "XNAS",
+        "country": "United States",
+        "country_code": "US",
+        "timezone": "EST",
+        "currency": "USD",
+        "trading_hours": "09:30 - 16:00",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
+    },
+    "XTKS": {
+        "name": "Tokyo Stock Exchange",
+        "provider": "marketstack",
+        "code": "XTKS",
+        "country": "Japan",
+        "country_code": "JP",
+        "timezone": "JST",
+        "currency": "JPY",
+        "trading_hours": "09:00 - 15:00",
+        "api": {
+            "base_url": "http://api.marketstack.com/v1",
+            "timeout": 20
+        }
     }
 }
