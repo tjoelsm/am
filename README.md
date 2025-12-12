@@ -71,3 +71,36 @@ Ejemplo: http://127.0.0.1:8000/report/ES0000000000
  - Ejecutar el servidor local: uvicorn app.main:app --reload
    > Si no funciona, puede ser porque Uvicorn no esté en PATH. Puedes ejecutarlo así: python -m uvicorn app.main:app --reload
  - http://127.0.0.1:8000/report/ES0000000000
+
+## obtener las claves par acada market:
+Breve plan: te explico dónde conseguir cada clave, cómo guardarla y un par de comandos de prueba.
+
+OpenFIGI (recomendado para mapear ISIN→ticker)
+
+Ir a https://www.openfigi.com/ → Sign up → Dashboard → Generate API key.
+Prueba rápida (reemplaza TU_OPENFIGI_KEY):
+curl -s -X POST https://api.openfigi.com/v3/mapping -H "Content-Type: text/json" -H "X-OPENFIGI-APIKEY: TU_OPENFIGI_KEY" -d '[{"idType":"ID_ISIN","idValue":"ES0178430E18"}]'
+Respuesta JSON mostrará ticker, exchCode/mic, name si existe.
+Marketstack (datos de mercado / EOD)
+
+Ir a https://marketstack.com/ → Crear cuenta → Dashboard → Copiar access_key.
+Prueba rápida (reemplaza TU_MARKETSTACK_KEY y SYMBOL):
+curl "http://api.marketstack.com/v1/eod?access_key=TU_MARKETSTACK_KEY&symbols=SYMBOL&limit=5"
+Nota: plan gratuito tiene límites y retraso en tiempo real.
+NewsAPI (si lo usas para noticias)
+
+https://newsapi.org/ → Sign up → Obtener apiKey.
+Prueba:
+curl "https://newsapi.org/v2/top-headlines?country=pt&apiKey=TU_NEWSAPI_KEY"
+Leeway / LSEXCHANGE key (si aplica)
+
+leeway parece un proveedor privado; busca su portal/dev docs o contacta al soporte de Leeway para solicitar credenciales.
+Euronext oficial: muchas APIs son comerciales. Revisa https://developer.euronext.com/ o contacta ventas para acceso a datos oficiales en tiempo real.
+Dónde guardar las claves
+
+Añade en props.env o .env en la raíz del proyecto:
+OPENFIGI_APIKEY=tu_openfigi_key
+MARKETSTACK_APIKEY=tu_marketstack_key
+LSEXCHANGE_APIKEY=tu_lsexchange_key
+LEEWAY_APIKEY=tu_leeway_key
+NEWSAPI_KEY=tu_newsapi_key
