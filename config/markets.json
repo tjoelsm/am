@@ -1,0 +1,17 @@
+{
+    "XLIS": {
+        "name": "Euronext Lisbon",
+        "provider": "leeway",
+        "code": "LS"
+    },
+    "XMC": {
+        "name": "Bolsa de Madrid",
+        "provider": "marketstack",
+        "code": "MC"
+    },
+    "XNYS": {
+        "name": "NYSE",
+        "provider": "marketstack",
+        "code": "XNYS"
+    }
+}
